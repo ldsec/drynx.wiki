@@ -6,7 +6,7 @@ For more information on how to run a protocol/service/simulation/app please refe
 
 ## Simulations
 
-We can run Drynx simulations in three different platforms: localhost (local machine), in [deterlab](https://www.isi.deterlab.net/index.php3) (a state-of-the-art scientific computing facility) and [ICCluster](http://install.iccluster.epfl.ch/Portal/) (an infrastructure that offers computing and storage services to EPFL researchers). Please refer to `github.com/lca1/unlynx/simul/platform` for all the information you need about how to execute the simulations in each of the platforms (it works exactly the same as UnLynx). For clarity purposes, here we show how to run the simulations in your local machine.
+We can run Drynx simulations in three different platforms: localhost (local machine), in [deterlab](https://www.isi.deterlab.net/index.php3) (a state-of-the-art scientific computing facility) and [ICCluster](http://install.iccluster.epfl.ch/Portal/) (an infrastructure that offers computing and storage services to EPFL researchers). Please refer to `github.com/lca1/unlynx/simul/platform` for all the information you need about how to execute the simulations in each of the platforms (*it works exactly the same as in UnLynx*). For clarity purposes, here we show how to run the simulations in your local machine.
 
 For each simulation we have to specify its configuration parameters using the correspondent _.toml_ file. Check `github.com/lca1/drynx/simul/runfiles` for examples. 
 

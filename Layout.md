@@ -8,7 +8,7 @@ Drynx is divided in different folders that organize source code by categories.
     ├── lib                           # Tools and utilities
         ├──  encoding                 # All encodings for the operations
     ├── protocols                     # Contains all the building blocks
-    ├── services                      # Contains services (aggregation of building blocks)
+    ├── services                      # Services: aggregation of building blocks
         ├──  api.go                   # Client-side (querier)
         ├──  api_skipchain.go         # Client-side (skipchain)
         ├──  service.go               # Server-side (querier)

@@ -15,7 +15,7 @@ Drynx is divided in different folders that organize source code by categories.
         ├──  service_skipchain.go      # Server-side (skipchain)
         ├──  service_data_provider.go  # Server-side (data provider)
     ├── simul                          # Code for simulating Drynx
-        ├──  runfiles                  # .toml files that allow setting up different simulations
+        ├──  runfiles                  # .toml files to set up simulations
         ├──  test_data                 # Files with runtime data (.csv)
     ├── LICENSE
     └── README.md

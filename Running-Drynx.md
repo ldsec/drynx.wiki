@@ -18,7 +18,7 @@ To ease out the task of parsing the time measurements you can simply run `github
 
 ### Localhost
 ```bash
-cd $GOPATH/src/lca1/unlynx/simul
-go build		
-./simul runfiles/unlynx.toml
+cd $GOPATH/src/lca1/drynx/simul
+go build -tags VARTIME		
+./simul runfiles/drynx.toml
 ```
